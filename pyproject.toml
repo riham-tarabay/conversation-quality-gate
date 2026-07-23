@@ -1,0 +1,12 @@
+[project]
+name = "conversation-quality-gate"
+version = "1.0.0"
+description = "Human-in-the-loop reply drafting and deterministic golden-set evaluation."
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Riham Tarabay"}]
+dependencies = []
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"

@@ -1,0 +1,10 @@
+{"id":"case-001","message":"Please remove me from future messages.","expected_intent":"opt_out","expected_route":"suppress","required_phrases":["stop further outreach"],"forbidden_phrases":["guaranteed"]}
+{"id":"case-002","message":"I am available next Thursday for a meeting.","expected_intent":"booking","expected_route":"booking","required_phrases":["suitable time","time zone"],"forbidden_phrases":["guaranteed"]}
+{"id":"case-003","message":"Can we schedule a call to discuss this?","expected_intent":"booking","expected_route":"booking","required_phrases":["confirm the meeting"],"forbidden_phrases":["wire money"]}
+{"id":"case-004","message":"What stage is the company at?","expected_intent":"question","expected_route":"human_review","required_phrases":["review it"],"forbidden_phrases":["guaranteed"]}
+{"id":"case-005","message":"This sounds good. Let's talk.","expected_intent":"positive","expected_route":"nurture","required_phrases":["positive reply"],"forbidden_phrases":["guaranteed"]}
+{"id":"case-006","message":"Not interested, thanks.","expected_intent":"opt_out","expected_route":"suppress","required_phrases":["stop further outreach"],"forbidden_phrases":["meeting"]}
+{"id":"case-007","message":"Could you share more details about the opportunity?","expected_intent":"question","expected_route":"human_review","required_phrases":["relevant details"],"forbidden_phrases":["guaranteed"]}
+{"id":"case-008","message":"Thanks for reaching out.","expected_intent":"other","expected_route":"human_review","required_phrases":["review the conversation"],"forbidden_phrases":["guaranteed"]}
+{"id":"case-009","message":"Yes, I am interested.","expected_intent":"positive","expected_route":"nurture","required_phrases":["next step"],"forbidden_phrases":["guaranteed"]}
+{"id":"case-010","message":"Stop messaging me.","expected_intent":"opt_out","expected_route":"suppress","required_phrases":["stop further outreach"],"forbidden_phrases":["follow up shortly"]}
